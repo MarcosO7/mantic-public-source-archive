@@ -1,12 +1,12 @@
 {
-  "observed_at_utc": "2026-12-06T22:27:23.982187Z",
+  "observed_at_utc": "2026-12-14T05:51:15.427872Z",
   "url": "https://data.trade.gov/downloadable_consolidated_screening_list/v1/consolidated.json",
   "http_status": 206,
   "request_range": "bytes=0-0",
   "headers": [
     [
       "Date",
-      "Sun, 06 Dec 2026 22:27:23 GMT"
+      "Mon, 14 Dec 2026 05:51:15 GMT"
     ],
     [
       "Content-Type",
@@ -30,15 +30,15 @@
     ],
     [
       "Expires",
-      "Sun, 06 Dec 2026 22:27:23 GMT"
+      "Mon, 14 Dec 2026 05:51:15 GMT"
     ],
     [
       "Last-Modified",
-      "Sun, 06 Dec 2026 22:15:05 GMT"
+      "Mon, 14 Dec 2026 05:15:04 GMT"
     ],
     [
       "ETag",
-      "0x8DF53E66187524C"
+      "0x8DF59A13665384C"
     ],
     [
       "Request-Context",
@@ -46,7 +46,7 @@
     ],
     [
       "x-azure-ref",
-      "20261206T222723Z-1744b5dd5ff7zpnlhC1BL1sd4s0000003gvg0000000035bq"
+      "20261214T055115Z-174765486752zjglhC1SN1n5mc0000000wvg00000000ect9"
     ],
     [
       "X-Cache",
@@ -54,10 +54,10 @@
     ],
     [
       "Content-Range",
-      "bytes 0-0/34298259"
+      "bytes 0-0/34319383"
     ]
   ],
-  "etag": "0x8DF53E66187524C",
-  "last_modified": "Sun, 06 Dec 2026 22:15:05 GMT",
+  "etag": "0x8DF59A13665384C",
+  "last_modified": "Mon, 14 Dec 2026 05:15:04 GMT",
   "purpose": "Observe source refresh metadata and maintain an active monitored preservation repository before the January capture."
 }
